@@ -137,4 +137,4 @@ The report is built on a sample dataset: four yearly sales CSVs plus a reference
 
 ---
 
-**Author:** Ezekiel Ebuetse · [GitHub](https://github.com/datawithezekiel)
+**Author:** Ezekiel Ebuetse, Data Scientist · [GitHub](https://github.com/datawithezekiel) · [LinkedIn](https://linkedin.com/in/ezekiel-ebuetse) · [Portfolio](https://ezekielebuetse.com)
